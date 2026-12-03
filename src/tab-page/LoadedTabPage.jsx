@@ -74,7 +74,7 @@ const LoadedTabPage = ({
       <main className="d-flex flex-column flex-grow-1">
         <AlertList
           topic="outline"
-          className="alert-list mx-0 mt-3"
+          className="mx-5 mt-3"
           customAlerts={{
             ...enrollmentAlert,
             ...logistrationAlert,
