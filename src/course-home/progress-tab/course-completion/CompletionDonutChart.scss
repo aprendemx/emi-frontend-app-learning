@@ -1,3 +1,7 @@
+// EMI: variables Sass de Paragon para $font-family-sans-serif (antes las importaba index.scss).
+@import "~@openedx/paragon/styles/scss/core/functions";
+@import "~@openedx/paragon/styles/scss/core/variables";
+
 // === VARIABLES EMI PARA DONUT CHART ===
 $emi-primary: #5a122c;
 $emi-secondary: #a86a2c;
